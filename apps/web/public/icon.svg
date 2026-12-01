@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#2a160c"/>
+  <circle cx="64" cy="64" r="52" fill="#f5e6c8" stroke="#c28b42" stroke-width="6"/>
+  <path d="M64 22 L74 48 L102 48 L80 65 L88 92 L64 76 L40 92 L48 65 L26 48 L54 48 Z" fill="#b45309" stroke="#78350f" stroke-width="3"/>
+  <text x="64" y="114" font-family="serif" font-weight="bold" font-size="18" text-anchor="middle" fill="#78350f">BANG!</text>
+</svg>

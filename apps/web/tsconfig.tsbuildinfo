@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/cardvisual.tsx","./src/components/gametable.tsx","./src/components/homescreen.tsx","./src/components/seatedlobby.tsx","./src/components/voicebar.tsx","./src/lib/distancehelper.ts","./src/lib/sound.ts","./src/lib/voice.ts","./src/store/usegamestore.ts"],"version":"5.9.3"}

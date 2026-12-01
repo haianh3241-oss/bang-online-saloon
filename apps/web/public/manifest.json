@@ -1,0 +1,18 @@
+{
+  "name": "BANG! Online — Miền Viễn Tây",
+  "short_name": "BANG! Online",
+  "description": "Chơi BANG! (Base Game + Dodge City) trực tuyến cùng bạn bè trên điện thoại và máy tính.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#160e09",
+  "theme_color": "#1c120c",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
